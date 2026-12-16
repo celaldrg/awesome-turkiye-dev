@@ -60,7 +60,7 @@ Widely used projects built by developers and companies from Türkiye.
 - [tr-geozones](https://github.com/epigra/tr-geozones) - Country, province, district, neighbourhood and postal code database for Laravel.
 - [Kandilli Rasathanesi API](https://github.com/orhanayd/kandilli-rasathanesi-api) - Free API that combines Kandilli and AFAD earthquake data.
 - [TurkishId](https://github.com/ssg/TurkishId) - Validator and generator for Turkish ID numbers (TC Kimlik No).
-
+- [VeriApi.Pro](https://veriapi.pro/dokumantasyon) - REST API for Türkiye data such as exchange rates, prayer times, holidays and postal codes; API key, free plan.
 ### Open Data
 
 - [TCMB EVDS](https://evds2.tcmb.gov.tr) - Central Bank of the Republic of Türkiye electronic data delivery system.
