@@ -152,6 +152,8 @@ Widely used projects built by developers and companies from Türkiye.
 - [awesome-podcasts (TR)](https://github.com/rShetty/awesome-podcasts/blob/master/TR.md) - Turkish software podcasts.
 - [githubist](https://github.com/alpcanaydin/githubist) - GitHub developer, location, language and repository stats for Türkiye.
 
+- [Awesome Free AI](https://awesome-free-ai.yanstd.dev/) - Daily-verified open-source catalog of free AI APIs, coding agents, and free GPU tiers with documented rate limits, catches, and a public JSON API.
+
 ## Contributing
 
 Contributions are welcome! Read the [contribution guidelines](CONTRIBUTING.md) first.
