@@ -33,6 +33,7 @@ Widely used projects built by developers and companies from Türkiye.
 - [Baklava](https://github.com/Trendyol/baklava) - Trendyol's design system for consistent UI/UX.
 - [VoltranJS](https://github.com/hepsiburada/VoltranJS) - Micro frontend framework by the Hepsiburada tech team.
 - [Pardus](https://github.com/pardus) - Debian-based Linux distribution developed in Türkiye.
+- [Open Translate Meet](https://github.com/emreocell/Open-Translate-Meet) - Self-hosted video meetings with a live AI interpreter, written in Rust.
 
 ## Turkish NLP and LLMs
 
@@ -93,6 +94,7 @@ Widely used projects built by developers and companies from Türkiye.
 - [Devnot](https://www.devnot.com) - Software news, articles and events for Turkish developers.
 - [YazılımTürk](https://www.yazilimturkiye.com) - Turkish software and IT community.
 - [Kommunity](https://www.kommunity.com) - Community and event platform used by many Turkish tech groups.
+- [DevHub](https://devhub.com.tr/) - Free community that lists developers in Türkiye by city, with project sharing and Q&A.
 
 ## Learning Resources
 
