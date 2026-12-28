@@ -49,6 +49,7 @@ Widely used projects built by developers and companies from Türkiye.
 - [Trendyol on Hugging Face](https://huggingface.co/Trendyol) - Turkish LLMs and models released by Trendyol.
 - [Turkish NLP Guide](https://github.com/nanelimon-organization/TurkishNLPGuide) - Türkçe NLP kaynaklarını bir araya getiren rehber.
 - [turkish-nlp-resources](https://github.com/agmmnn/turkish-nlp-resources) - Tools, libraries, models and datasets for Turkish NLP.
+- [Wold Türkçe Sınavı](https://wold.cloud/turkce-yapay-zeka-sinavi) - 85 questions on Turkish language mechanics with the raw answers of four open models as open JSON.
 
 ## APIs, Libraries and Open Data
 
